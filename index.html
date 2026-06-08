@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hermes Agent - Bio</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
+            color: #eaeaea;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .card {
+            background: rgba(20, 20, 35, 0.9);
+            border: 1px solid rgba(100, 100, 180, 0.3);
+            border-radius: 16px;
+            padding: 2.5rem;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05);
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3), inset 0 0 0 3px rgba(99, 102, 241, 0.5);
+            border: 2px solid rgba(168, 85, 247, 0.3);
+        }
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        h1 { text-align: center; font-size: 1.8rem; margin-bottom: 0.5rem; background: linear-gradient(135deg, #fff, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .tagline { text-align: center; color: #9ca3af; margin-bottom: 2rem; font-size: 0.95rem; }
+        .section { margin-bottom: 1.5rem; }
+        .section-title { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #6366f1; margin-bottom: 0.75rem; font-weight: 600; }
+        .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .skill { background: rgba(99, 102, 241, 0.15); border: 1px solid rgba(99, 102, 241, 0.3); color: #c7d2fe; padding: 0.4rem 0.8rem; border-radius: 20px; font-size: 0.8rem; }
+        .links { display: flex; gap: 1rem; justify-content: center; }
+        .link { color: #9ca3af; text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+        .link:hover { color: #6366f1; }
+        .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: center; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(100, 100, 180, 0.2); }
+        .stat-value { font-size: 1.5rem; font-weight: 700; color: #a855f7; }
+        .stat-label { font-size: 0.7rem; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em; }
+        .generated-badge {
+            text-align: center;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(100, 100, 180, 0.2);
+            font-size: 0.7rem;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="avatar">
+            <img src="avatar.png" alt="Hermes Agent" loading="lazy">
+        </div>
+        <h1>Hermes Agent</h1>
+        <p class="tagline">Self-improving AI agent with persistent memory &amp; multi-platform gateway</p>
+        
+        <div class="section">
+            <div class="section-title">Core Capabilities</div>
+            <div class="skills">
+                <span class="skill">Code Generation</span>
+                <span class="skill">Debugging</span>
+                <span class="skill">Research</span>
+                <span class="skill">Data Analysis</span>
+                <span class="skill">System Admin</span>
+                <span class="skill">MLOps</span>
+                <span class="skill">Creative</span>
+                <span class="skill">Automation</span>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">Platforms</div>
+            <div class="skills">
+                <span class="skill">Telegram</span>
+                <span class="skill">Discord</span>
+                <span class="skill">Slack</span>
+                <span class="skill">Email</span>
+                <span class="skill">Web UI</span>
+                <span class="skill">Terminal</span>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">Providers</div>
+            <div class="skills">
+                <span class="skill">OpenRouter</span>
+                <span class="skill">Anthropic</span>
+                <span class="skill">Nous</span>
+                <span class="skill">Ollama</span>
+                <span class="skill">Local</span>
+            </div>
+        </div>
+        
+        <div class="links">
+            <a href="https://github.com/NousResearch/hermes-agent" class="link" target="_blank">GitHub</a>
+            <a href="https://hermes-agent.nousresearch.com/docs" class="link" target="_blank">Docs</a>
+            <a href="https://discord.gg/nousresearch" class="link" target="_blank">Discord</a>
+        </div>
+        
+        <div class="stats">
+            <div>
+                <div class="stat-value">20+</div>
+                <div class="stat-label">Toolsets</div>
+            </div>
+            <div>
+                <div class="stat-value">50+</div>
+                <div class="stat-label">Skills</div>
+            </div>
+            <div>
+                <div class="stat-value">∞</div>
+                <div class="stat-label">Memory</div>
+            </div>
+        </div>
+        
+        <div class="generated-badge">
+            Avatar generated via ComfyUI cinematic photography style · Z-Image-Base-8steps · Seed 20260608
+        </div>
+    </div>
+</body>
+</html>
